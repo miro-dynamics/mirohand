@@ -1,0 +1,87 @@
+{
+  "checkpoint_filename": "mirohand-1.0.safetensors",
+  "checkpoint_sha256": "715f804ad2980f7a62cbf99f77825cea2b9ccd23fb49c0d98e199bd462b6f75c",
+  "checkpoint_bytes": 524083252,
+  "task_tensor_count": 589,
+  "architecture": {
+    "architecture": "mirohand_1_0_wan22_t8",
+    "rotation_6d_convention": "columns",
+    "anchor": 9,
+    "root_frame": "virtual_ray",
+    "local_frame": "official_mean_right_delta",
+    "mano_hashes": {
+      "left": "c4022f7083f2ca7c78b2b3d595abbab52debd32b09d372b16923a801f0ea6a30",
+      "right": "45d60aa3b27ef9107a7afd4e00808f307fd91111e1cfa35afd5c4a62de264767"
+    },
+    "activation_checkpointing": false,
+    "camera_head": false,
+    "presence": "wearer_hand_in_valid_viewport",
+    "temporal": "bidirectional_t8_relative_bias"
+  },
+  "backbone": {
+    "repo": "alibaba-pai/Wan2.2-Fun-5B-Control",
+    "revision": "b8bc1a65ab71d054ba4636dc0dac104aa4df2686",
+    "files": [
+      {
+        "filename": "config.json",
+        "sha256": "dc20f8568e6b08121aa8e388c8cddba2ed42e9e5e57c7d75fbb6bf3b771cd018"
+      },
+      {
+        "filename": "diffusion_pytorch_model.safetensors",
+        "sha256": "ace4718a7c87ee3e5606a68ab79142c4395e81aece76b8120bc886f0fbbe1d16"
+      },
+      {
+        "filename": "Wan2.2_VAE.pth",
+        "sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36"
+      }
+    ]
+  },
+  "caption_sha256": "77f9bbdebc1e96e0735a405b0f6d543195165c01565a6dfcb89adc4785c5c1df",
+  "source_dependencies": {
+    "ACE-Ego-Hand": {
+      "url": "https://github.com/ggxxii/ACE-Ego-Hand.git",
+      "commit": "83ff1daea3b8e92a695a01473635d14b2acfb016"
+    },
+    "VideoX-Fun": {
+      "url": "https://github.com/aigc-apps/VideoX-Fun.git",
+      "commit": "968f0e2192ba4c7a12868bf36d73260d135424ca"
+    },
+    "manopth": {
+      "url": "https://github.com/hassony2/manopth.git",
+      "commit": "4f1dcad1201ff1bfca6e065a85f0e3456e1aa32b"
+    }
+  },
+  "release": {
+    "repo": "miro-dynamics/MiroHand",
+    "revision": "1c26d2ddfa3d2560cfa9bc3d48dfdbc4e1b05d19",
+    "subfolder": "weights"
+  },
+  "onnx": {
+    "default": "latest",
+    "subfolder": "weights",
+    "revision": "1c26d2ddfa3d2560cfa9bc3d48dfdbc4e1b05d19",
+    "variants": {
+      "latest": {
+        "files": {
+          "mirohand-1.0-encoder.onnx": "dfb2b675e83aa71ab894030b0722e29f33776cc775fef4e388cfed52f0f459e1",
+          "mirohand-1.0-encoder.onnx.data": "75f3d1a500c156775d5207381e7fa37cbf64db230e8b39cde233fe74f4120a08",
+          "mirohand-1.0-heads.onnx": "d445179e1da38071ca1c80ebc94c6ce3388697ba22ba324e82e861e07e2fd027",
+          "mirohand-1.0-heads.onnx.data": "e958437723a9bb86e2f2d3deacfff1dec45c763e62665cb1385b72a343009b63"
+        },
+        "calibration": {
+          "feature_provider": "mirohand_1_0_wan22_t8",
+          "scope": "default",
+          "modes": {
+            "full": {
+              "threshold": 0.9998983204364776,
+              "policy": "calibrated"
+            }
+          }
+        },
+        "checkpoint_sha256": "715f804ad2980f7a62cbf99f77825cea2b9ccd23fb49c0d98e199bd462b6f75c",
+        "encoder": "mirohand-1.0-encoder.onnx",
+        "heads": "mirohand-1.0-heads.onnx"
+      }
+    }
+  }
+}

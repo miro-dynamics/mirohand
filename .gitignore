@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+_deps/
+weights/
+assets/mano/
+results/
+caption.safetensors

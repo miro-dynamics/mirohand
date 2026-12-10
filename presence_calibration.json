@@ -1,0 +1,10 @@
+{
+  "feature_provider": "mirohand_1_0_wan22_t8",
+  "scope": "default",
+  "modes": {
+    "full": {
+      "threshold": 0.9998983204364776,
+      "policy": "calibrated"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+# MiroHand Model and Code License 1.0
+
+Required Notice: Copyright 2026 Miro Dynamics (https://mirod.ai)
+
+## Acceptance
+
+In order to receive any license under these terms, you must agree to
+them as both strict obligations and conditions to all of your licenses.
+
+## Scope
+
+These terms apply to the MiroHand-owned source code, scripts, model
+architectures, model weights, checkpoints (in ONNX, PyTorch, or other
+formats), and documentation made available by Miro Dynamics under this
+license (collectively, the **Materials**).
+
+These terms do not apply to, and do not grant any rights in, third-party
+software, pretrained backbones, or third-party model assets (including
+MANO model files, `manopth`, Wan2.2, or VideoX-Fun). All third-party
+components remain subject to their respective licenses and, where
+applicable, must be licensed separately from their respective rights
+holders.
+
+## Copyright License
+
+The licensor grants you a copyright license for the Materials to do
+everything you might do with the Materials that would otherwise infringe
+the licensor's copyright in them for any **permitted purpose**. However,
+you may only distribute the Materials according to [Distribution
+License](#distribution-license) and make changes, derivative models, or
+new works based on the Materials according to [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license to distribute
+copies of the Materials, including changes and new works permitted by
+[Changes and New Works License](#changes-and-new-works-license), solely
+for permitted purposes and subject to [Notices](#notices).
+
+## Notices
+
+You must ensure that anyone who receives a copy of any part of the
+Materials (or any derivative model or work based on them) from you also
+receives a copy of these terms, as well as copies of any plain-text
+lines beginning with `Required Notice:` provided by the licensor with
+the Materials:
+
+> Required Notice: Copyright 2026 Miro Dynamics (https://mirod.ai)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes,
+fine-tuned or distilled models, and other new works based on the
+Materials solely for a **permitted purpose**. Any such derivative work
+or derivative model remains subject to the use restrictions and notice
+requirements of these terms.
+
+## Patent License
+
+The licensor grants you a patent license for the Materials that covers
+patent claims the licensor can license, or becomes able to license, that
+you would infringe by using the Materials for a permitted purpose.
+
+## Fair Use
+
+You may have "fair use" or similar statutory rights for the Materials
+under applicable law. These terms do not limit them.
+
+## Permitted Purposes
+
+Use of the Materials is for a **permitted purpose** only if it falls
+within one of the following two categories:
+
+### 1. Academic and Noncommercial Research
+
+Use of the Materials by any individual, university, or research
+institution strictly for noncommercial academic research, teaching,
+benchmarking, or personal noncommercial evaluation, without commercial
+advantage or monetary compensation.
+
+### 2. Small Business Commercial Use
+
+Use of the Materials for the benefit of your company is a permitted
+purpose **only if your company simultaneously satisfies both of the
+following conditions**:
+
+1. Your company has **fewer than 50** total individuals working as
+   employees and independent contractors; **and**
+2. Your company had **less than 500,000 USD** in total revenue in the
+   prior tax year.
+
+## Commercial Restrictions and Commercial Licensing
+
+Any commercial use of the Materials by a company or organization that
+does **not** satisfy both conditions of [Small Business Commercial
+Use](#2-small-business-commercial-use) (i.e., having 50 or more total
+individuals, **or** 500,000 USD or more in prior-year total revenue) is
+**not** permitted under these terms.
+
+Prohibited commercial uses for non-qualifying companies include, without
+limitation:
+
+- Integrating the Materials into commercial products, hardware, or
+  internal commercial workflows;
+- Offering hosted inference, APIs, or SaaS powered by the Materials;
+- Using the Materials or their outputs to generate, annotate, or curate
+  commercial datasets, or to train, fine-tune, or distill competing
+  commercial models.
+
+To obtain a separate **Commercial License** for any use not permitted by
+these terms, please contact Miro Dynamics at <contact@mirod.ai> or
+via <https://mirod.ai>.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your
+licenses to anyone else, or prevent the licensor from granting licenses
+to anyone else. These terms do not imply any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the Materials infringe or contribute
+to infringement of any patent, your patent license for the Materials
+granted under these terms ends immediately. If your company makes such a
+claim, your patent license ends immediately for work on behalf of your
+company.
+
+## Violations
+
+The first time you are notified in writing that you have violated any of
+these terms, or done anything with the Materials not covered by your
+licenses, your licenses can nonetheless continue if you come into full
+compliance with these terms, and take practical steps to correct past
+violations, within 32 days of receiving notice. Otherwise, all your
+licenses end immediately.
+
+## No Liability
+
+***As far as the law allows, the Materials are provided "as is", without
+any warranty or condition of any kind, and the licensor will not be
+liable to you for any damages arising out of these terms or the use or
+nature of the Materials, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is **Miro Dynamics** (<https://mirod.ai>), and the
+**Materials** are the MiroHand-owned software, model architectures,
+model weights, and related files offered by the licensor under these
+terms.
+
+**You** refers to the individual or entity agreeing to these terms.
+
+**Your company** is any legal entity, sole proprietorship, or other kind
+of organization that you work for, plus all organizations that have
+control over, are under the control of, or are under common control with
+that organization. **Control** means ownership of substantially all the
+assets of an entity, or the power to direct its management and policies
+by vote, contract, or otherwise. Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the Materials
+under these terms.
+
+**Use** means anything you do with the Materials requiring one of your
+licenses, including running inference, modifying code, or creating
+derivative models.
