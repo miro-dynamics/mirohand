@@ -8,14 +8,15 @@
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-<p align="center"><a href="https://mirod.ai/blog/mirohand-1-0"><img src="https://img.shields.io/badge/%F0%9F%8C%90_%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-254B68" alt="项目主页" height="20"></a> <a href="https://huggingface.co/miro-dynamics/MiroHand/tree/main/weights"><img src="https://img.shields.io/badge/Hugging_Face-3F3210?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" height="20"></a> <img src="https://img.shields.io/badge/%F0%9F%93%84_%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%88%E5%8D%B3%E5%B0%86%E5%8F%91%E5%B8%83%EF%BC%89-4B5563" alt="技术报告（即将发布）" height="20"></p>
+<p align="center"><a href="https://mirod.ai/blog/mirohand-1-0"><img src="https://img.shields.io/badge/%F0%9F%8C%90_%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-254B68" alt="项目主页" height="20"></a> <a href="https://huggingface.co/miro-dynamics/MiroHand/tree/main/weights"><img src="https://img.shields.io/badge/Hugging_Face-3F3210?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" height="20"></a> <a href="https://arxiv.org/pdf/2612.18207"><img src="https://img.shields.io/badge/%F0%9F%93%84_%E8%AE%BA%E6%96%87-B31B1B" alt="论文" height="20"></a></p>
 
-![MiroHand 技术报告概览，展示多模态输入、世界坐标系手部重建和基准结果](docs/assets/teaser.png)
+![MiroHand 论文概览，展示多模态输入、世界坐标系手部重建和基准结果](docs/assets/teaser.png)
 
 MiroHand 从第一视角视频恢复拍摄者左右手的米制三维运动。MiroHand 1.0 在当前相机坐标系下输出每只手的 MANO 网格及 21 个关节。
 
 ## <img src="docs/assets/icons/newspaper.png" width="24" height="24" valign="middle" alt=""> 新闻
 
+- **2026 年 12 月 14 日** · 正式发布 MiroHand 论文。[论文](https://arxiv.org/pdf/2612.18207)
 - **2026 年 12 月 11 日** · 正式发布 MiroHand 推理代码和模型权重。[模型权重](#模型权重)
 
 ## <img src="docs/assets/icons/list-checks.png" width="24" height="24" valign="middle" alt=""> 待办

@@ -8,14 +8,15 @@
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><a href="https://mirod.ai/en/blog/mirohand-1-0"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Project_Page-254B68" alt="Project Page" height="20"></a> <a href="https://huggingface.co/miro-dynamics/MiroHand/tree/main/weights"><img src="https://img.shields.io/badge/Hugging_Face-3F3210?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" height="20"></a> <img src="https://img.shields.io/badge/%F0%9F%93%84_Tech_Report_%28Coming_Soon%29-4B5563" alt="Tech Report (Coming Soon)" height="20"></p>
+<p align="center"><a href="https://mirod.ai/en/blog/mirohand-1-0"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Project_Page-254B68" alt="Project Page" height="20"></a> <a href="https://huggingface.co/miro-dynamics/MiroHand/tree/main/weights"><img src="https://img.shields.io/badge/Hugging_Face-3F3210?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" height="20"></a> <a href="https://arxiv.org/pdf/2612.18207"><img src="https://img.shields.io/badge/%F0%9F%93%84_Paper-B31B1B" alt="Paper" height="20"></a></p>
 
-![MiroHand tech report teaser showing multimodal inputs, world-space hand reconstruction, and benchmark results](docs/assets/teaser.png)
+![MiroHand paper teaser showing multimodal inputs, world-space hand reconstruction, and benchmark results](docs/assets/teaser.png)
 
 MiroHand recovers the wearer's left and right hands in metric 3D from first-person footage. MiroHand 1.0 predicts a MANO mesh and 21 joints for each hand in the current camera frame.
 
 ## <img src="docs/assets/icons/newspaper.png" width="24" height="24" valign="middle" alt=""> News
 
+- **December 14, 2026** · We released the MiroHand paper on arXiv. [Paper](https://arxiv.org/pdf/2612.18207)
 - **December 11, 2026** · We released the MiroHand inference code and model checkpoints. [Model Zoo](#model-zoo)
 
 ## <img src="docs/assets/icons/list-checks.png" width="24" height="24" valign="middle" alt=""> To do
